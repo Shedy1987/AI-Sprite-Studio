@@ -1,0 +1,7 @@
+﻿{
+  "name": "AI Sprite Studio",
+  "description": "256x256 piksel sanat hayvan sprite sayfalarÄ± Ã¼retimi, ÅŸeffaf PNG iÅŸleme, animasyon Ã¶nizleme ve toplu ZIP dÄ±ÅŸa aktarÄ±m stÃ¼dyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
