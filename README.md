@@ -123,4 +123,9 @@ Bu depoda uygulamanın kaynak kodu, kurulum dokümantasyonu ve arayüzü anlatan
 
 ## Lisans
 
-Bu kaynak pakette bir lisans dosyası bulunmamaktadır. Yeniden kullanım ve dağıtım koşullarını belirlemek için bir `LICENSE` dosyası ekleyin.
+Bu depodaki özgün uygulama kaynak kodu MIT Lisansı kapsamında sunulur. Ayrıntılar için [LICENSE](./LICENSE) dosyasına bakın.
+
+- MIT lisansı, bu projeye ait özgün kaynak kod ve proje dokümantasyonu için geçerlidir.
+- Üçüncü taraf paketler kendi lisansları altında dağıtılır; ilgili bildirimlere ve lisans koşullarına uyun.
+- Gemini API kullanımı, API anahtarları, ücretler ve Google hizmet koşulları bu depodan bağımsızdır.
+- Kullanıcıların içe aktardığı veya uygulamayla oluşturduğu görseller ve prompt içerikleri, aksi ayrıca belirtilmedikçe bu yazılım lisansının kapsamına girmez.
